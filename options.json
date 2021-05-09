@@ -9,14 +9,15 @@
       "Home.md"
     ],
     "order": [
+      "Game-Overview.md",
       "Story.md",
+      "Characters.md",
       "World-and-Levels.md",
       "Game-Interface.md",
       "Gameplay.md",
       "Models-and-Animations.md",
       "Sound.md",
-      "Technical-Design.md",
-      "Character.md"
+      "Technical-Design.md"
     ]
   },
   "separator": ":-",

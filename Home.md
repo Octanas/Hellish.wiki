@@ -10,10 +10,10 @@
 ## Table of Contents
   * [Game Overview](./Game-Overview)
   * [Story](./Story)
+  * [Characters](./Characters)
   * [World and Levels](./World-and-Levels)
   * [Game Interface](./Game-Interface)
   * [Gameplay](./Gameplay)
   * [Models and Animations](./Models-and-Animations)
   * [Sound](./Sound)
   * [Technical Design](./Technical-Design)
-  * [Character](./Character)
