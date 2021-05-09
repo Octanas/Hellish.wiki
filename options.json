@@ -5,11 +5,17 @@
     "category-1": "{{{subitems}}}\n"
   },
   "rules": {
-    "exclude": [
-      "Home.md"
-    ],
+    "exclude": [],
     "order": [
-      "Home.md"
+      "Home.md",
+      "Game-Overview.md",
+      "Story.md",
+      "World-and-Levels.md",
+      "Game-Interface.md",
+      "Gameplay.md",
+      "Models-and-Animations.md",
+      "Sound.md",
+      "Technical-Design.md"
     ]
   },
   "separator": ":-",
