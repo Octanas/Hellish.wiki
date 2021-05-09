@@ -1,0 +1,2 @@
+## About the Game
+***Hellish*** is a single-player hack and slash platformer the gives the player control of Akira, a skilled demon slayer swordsman who dedicated his whole life to ridding the world of hell beasts. When going against his greatest foe yet, Akira is defeated and transported to his enemies' home realm; but he won't go down easily. Discover more about Akira and his journey through Hell, while gaining new powers, unlocking new weapons and defeating hordes of demons to finally get your revenge.
