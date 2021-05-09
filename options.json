@@ -2,20 +2,21 @@
   "menu": {
     "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
     "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
-    "category-1": "{{{subitems}}}\n"
+    "category-1": "## [Table of Contents](./Home)\n{{{subitems}}}\n"
   },
   "rules": {
-    "exclude": [],
+    "exclude": [
+      "Home.md"
+    ],
     "order": [
-      "Home.md",
-      "Game-Overview.md",
       "Story.md",
       "World-and-Levels.md",
       "Game-Interface.md",
       "Gameplay.md",
       "Models-and-Animations.md",
       "Sound.md",
-      "Technical-Design.md"
+      "Technical-Design.md",
+      "Character.md"
     ]
   },
   "separator": ":-",
