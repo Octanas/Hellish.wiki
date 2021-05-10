@@ -5,7 +5,7 @@
 ## Mechanics
 
 
-## Gameplay Controls
+## Controls
 Hellish is game that can be played with keyboard and mouse or with gamepad.
 The key configuration is the following:
 
