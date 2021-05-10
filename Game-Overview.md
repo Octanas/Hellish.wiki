@@ -12,5 +12,10 @@
 ## Genre
 **Hellish** is a hack and slash platformer with horror elements.
 
+## Platform/Hardware Requirements
+- PC (Windows)
+- No internet connection required
+- Gamepad Supported and Recommended
+
 ## Target Audience
 This game is targeted to players who like games akin to *Devil May Cry* and *Bayonetta*, i.e. hack and slashers, and who are interested in the Hell and Japan setting and mythology.
