@@ -1,3 +1,4 @@
 # **Models**
 Main Character
-![](https://imgur.com/jNk6Ihy)
+
+![](https://i.imgur.com/jNk6Ihy.png)
