@@ -16,7 +16,57 @@ However, his journey comes to an end, as the last parts of his body and being tr
 
 ## Cutscenes
 
-**TODO**
+### Cutscene #1
+
+At the beginning of the game, when Akira is on the train and steps out of it.
+
+#### Characters
+
+- Akira
+
+#### Environments
+
+- Japanese Village
+- Train
+- Orphanage Room
+
+#### Important Notes
+
+- This scene should include the brief flashbacks as they are described in the script.
+
+### Cutscene #2
+
+After the first battle with Gurēto Oni, when Akira has the upper hand on his opponent and is then surprised by Gurēto Oni's power.
+
+#### Characters
+
+- Akira
+- Gurēto Oni
+
+#### Environments
+
+- Japanese Village
+
+#### Important Notes
+- This scene transitions into another scene, technically set in a different place, but since the environment is visually the same, the same assets can be used.
+- Akira has his right leg ripped off and later has a demon leg in that same spot, so his model needs to be changed.
+- Even though this cutscene has two scenes, it should still be considered just one cutscene, as there is no gameplay and even change of environment between them.
+
+### Cutscene #3
+
+After the second battle with Gurēto Oni, when Akira defeats his opponent and kills him.
+
+#### Characters
+- Akira
+- Gurēto Oni
+- Demons
+
+#### Environments
+- Hell
+
+#### Important Notes
+- Once again, Akira's model changes throughout the cutscene, even though the differences are more subtle in this one.
+- This cutscene will cut to black abruptly at the end.
 
 ## Story Script
 
