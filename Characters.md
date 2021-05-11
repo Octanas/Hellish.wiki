@@ -9,6 +9,7 @@
 ## Enemies
 ### Fire Demon
 ...
+
 Attack:
 * attack from distance with fire balls
 
@@ -16,6 +17,7 @@ Attack:
 
 ### Purple Demon ("Executioner")
 ...
+
 Attack:
 * melee attack, attack with a whip made of bones
 * jumping against player while attacking
@@ -24,6 +26,7 @@ Attack:
 
 ### Boss ("Gureto Oni")
 ...
+
 Attack:
 * attack from distance with magic 
 * melee attack
