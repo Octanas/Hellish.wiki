@@ -1,5 +1,5 @@
 # Gameplay
-/-
+...
 
 ## Controls
 Hellish is game that can be played with keyboard and mouse or with gamepad.
@@ -46,26 +46,26 @@ Akira is capable of two types of attacks:
 Besides the basic attack, the player can continuously perfom a heavy attack (combo), by attacking again after the basic attak is done.
 
 ### Dodge Roll
-/-
+...
 
 ### Player Abilities
 #### Leap
-/-(Area of effect attack)
+...(Area of effect attack)
 
 #### Stomp 
-/-
+...
 
 #### Claw hand 
-/-(grab enemies and climb walls)
+...(grab enemies and climb walls)
 
 #### Shoot ball of fire from claw 
-/-(long range attack)
+...(long range attack)
 
 #### Stream of fire from mouth
-/-
+...
 
 ### Camera Look
 The camera moves with the mouse cursor or with the right stick. If you want to look at a specific direction you need to point the cursor at it.
 
 ### Recenter Camera
-/-
+...
