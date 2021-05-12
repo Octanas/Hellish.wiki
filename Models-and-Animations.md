@@ -3,7 +3,7 @@
 
 ![](https://i.imgur.com/jNk6Ihy.png)
 
-## Enemys
+## Enemies
 ### Fire Demon
 ![](https://imgur.com/gruogfi.png)
 ### Purple Demon
