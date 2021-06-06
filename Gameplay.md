@@ -12,10 +12,11 @@ Jump |Space | -
 Grab ledge/Climb |Space | -
 Equip/Unequip Weapon | X | -
 Attack |Left Mouse Button |Button West
-Dodge Roll | - | -
-Ability 1 | - | -
-Ability 2 | - | -
-Ability 3 | - | -
+Dodge Roll | Ctrl | -
+Leap | Shift | -
+Fire Sword | T | -
+Fire Breath | G | -
+Claw | - | -
 Camera Look |Mouse Cursor |Right Stick
 Recenter Camera | - | -
 
@@ -50,18 +51,15 @@ Besides the basic attack, the player can continuously perfom a heavy attack (com
 
 ### Player Abilities
 #### Leap
-...(Area of effect attack)
-
-#### Stomp 
 ...
 
-#### Claw hand 
-...(grab enemies and climb walls)
+#### Fire Sword
+...
 
-#### Shoot ball of fire from claw 
-...(long range attack)
+#### Fire Breath
+...
 
-#### Stream of fire from mouth
+#### Claw
 ...
 
 ### Camera Look
