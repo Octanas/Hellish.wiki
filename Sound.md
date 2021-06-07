@@ -15,9 +15,11 @@ Sound ID | Description | Relative to | Done
 **player_sword_basic** | Sound for player basic sword attack (1 slash) | Player Character | :white_check_mark:
 **player_sword_combo** | Sound for player sword attack combo (2 slashes, 3 steps, 1 jump that cuts vertically) | Player Character | :white_check_mark:
 **player_dodge** | Sound for player dodge roll (dash) | Player Character | :white_check_mark:
+**player_zipline** | Sound for the player using a zipline | Player Character | :white_check_mark:
 **player_wield** | Sound for player wielding the sword | Player Character | :white_check_mark:
 **player_unwield** | Sound for player unwielding the sword | Player Character | :white_check_mark:
 **player_struggle** | Misc. sounds for player struggle | Player Character | :white_check_mark:
+**player_fall** | Sound for player fall death (falls of the map into the void) | Player Character | :white_check_mark:
 **player_death** | Sound for player death (fall on their knees and drop) | Player Character | :white_check_mark:
 **fire_demon_run** | Sound for Fire Demon run | Fire Demon Character | :white_check_mark:
 **fire_demon_attack** | Sound for Fire Demon attack (throws fireball) | Fire Demon Character | :white_check_mark:
