@@ -6,6 +6,7 @@
 - João Filipe Carvalho Araújo - up201705577@fe.up.pt
 - Marco Alexandre Fernandes Gomes - 40190311@esmad.ipp.pt
 - Paulo Jorge Palhau Moutinho - up201704710@fe.up.pt
+- Rafael Cruz Silva - up202003387@up.pt
 
 ## Table of Contents
   * [Game Overview](./Game-Overview)
