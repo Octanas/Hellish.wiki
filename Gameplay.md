@@ -8,17 +8,15 @@ The key configuration is the following:
 Action |Keyboard & Mouse |Gamepad
 :---: |:---: |:---:
 Move  | W (Up) <br>S (Down)<br>A (Left)<br>D (Right) |Left Stick
-Jump |Space | -
-Grab ledge/Climb |Space | -
-Equip/Unequip Weapon | X | -
+Jump |Space | Button South
+Grab ledge/Climb |Space | Button South
+Equip/Unequip Weapon | X | D-pad Down
 Attack |Left Mouse Button |Button West
-Dodge Roll | Ctrl | -
-Leap | Shift | -
-Fire Sword | T | -
-Fire Breath | G | -
-Claw | - | -
+Dodge Roll | Ctrl | Button East
+Leap | Shift | Left Shoulder
+Fire Wall| T | Left Trigger
+Fire Breath | G | Right Trigger
 Camera Look |Mouse Cursor |Right Stick
-Recenter Camera | - | -
 
 ## Mechanics
 ### Moving
@@ -53,17 +51,12 @@ Besides the basic attack, the player can continuously perfom a heavy attack (com
 #### Leap
 ...
 
-#### Fire Sword
+#### Fire Wall
 ...
 
 #### Fire Breath
 ...
 
-#### Claw
-...
-
 ### Camera Look
 The camera moves with the mouse cursor or with the right stick. If you want to look at a specific direction you need to point the cursor at it.
 
-### Recenter Camera
-...
