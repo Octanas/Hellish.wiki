@@ -8,8 +8,8 @@
 ![](https://imgur.com/gruogfi.png)
 ### Purple Demon
 ![](https://imgur.com/f3W3tsq.png)
-### Boss Final(Em progresso)
-![](https://imgur.com/RgDh1Me.png)
+### Boss Final
+[![Capturar.png](https://i.postimg.cc/wj06BHXd/Capturar.png)](https://postimg.cc/k2Rrj0Yj)
 
 ## Scenario(Em progresso)
 
