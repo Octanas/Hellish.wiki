@@ -31,4 +31,6 @@ Attack:
 * attack from distance with magic 
 * melee attack
 
+[model](https://github.com/Octanas/Hellish/wiki/Models-and-Animations#boss-final)
+
 ...
