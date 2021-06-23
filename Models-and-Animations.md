@@ -1,7 +1,7 @@
 # **Models**
 ## Main Character
 
-![](https://i.imgur.com/jNk6Ihy.png)
+![](https://imgur.com/a/TJVLyap)
 
 ## Enemies
 ### Fire Demon
