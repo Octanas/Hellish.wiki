@@ -1,5 +1,7 @@
 # Hellish - Game Design Document
-![](https://imgur.com/LZa6kKk.png)
+
+![](./resources/hellish_logo.png)
+
 ### Developed by Team I
 - Ana Rita Santos - up201605240@fe.up.pt
 - Filipe Guedes Barbosa - up201909573@fe.up.pt

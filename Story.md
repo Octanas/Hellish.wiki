@@ -70,4 +70,4 @@ After the second battle with Gurēto Oni, when Akira defeats his opponent and ki
 
 ## Story Script
 
-The game's story script is available [here](./HellishScript3.1.pdf).
+The game's story script is available [here](./resources/HellishScript3.1.pdf).

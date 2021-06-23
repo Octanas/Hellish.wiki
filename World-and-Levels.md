@@ -1,7 +1,7 @@
 ## Level 1 (Village)
 
 ### Mockup
-![Level 1 Mockup](./level_1_mockup.png)
+![Level 1 Mockup](./resources/level_1_mockup.png)
 
 ### Final Level Design of Level 1
 ![](https://imgur.com/2Fk1hIH.png)
