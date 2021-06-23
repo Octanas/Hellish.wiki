@@ -45,16 +45,16 @@ Sound ID | Description | Relative to | FMOD Event Name | Done
 **chest_closing** | Sound of chest closing | Chest | `event:/Chest/chest-close` | :heavy_check_mark:
 **zipline_start** | Sound of starting to use zipline | Zipline | `event:/Zipline/zipline_start` | :heavy_check_mark:
 **zipline_end** | Sound of finishing using zipline | Zipline | `event:/Zipline/zipline_end` | :heavy_check_mark:
-**env_river** | Enviroment sound of a river running | Environment (Level 1 - Village) | `event:/River/river` | :heavy_check_mark:
-**env_waterfall** | Enviroment sound of a waterfall | Environment (Level 1 - Village) | `event:/Ambiance/waterfall` | :heavy_check_mark:
-**env_wind** | Enviroment sound of wind | Environment (Level 1 - Village) | | :white_check_mark:
-**env_volcano** | Enviroment sound of a volcano eruption | Environment (Level 2 - Hell) | | :white_check_mark:
-**env_lava** | Enviroment sound of lava | Environment (Level 2 - Hell) | | :white_check_mark:
+**env_river** | Enviroment sound of a river running | [Environment (Level 1 - Village)](./World-and-Levels#level-1-village) | `event:/River/river` | :heavy_check_mark:
+**env_waterfall** | Enviroment sound of a waterfall | [Environment (Level 1 - Village)](./World-and-Levels#level-1-village) | `event:/Ambiance/waterfall` | :heavy_check_mark:
+**env_wind** | Enviroment sound of wind | [Environment (Level 1 - Village)](./World-and-Levels#level-1-village) | | :white_check_mark:
+**env_volcano** | Enviroment sound of a volcano eruption | [Environment (Level 2 - Hell)](./World-and-Levels#level-2-hell) | | :white_check_mark:
+**env_lava** | Enviroment sound of lava | [Environment (Level 2 - Hell)](./World-and-Levels#level-2-hell) | | :white_check_mark:
 **menu_item_click** | Sound for item click on menus | UI | `event:/Click` | :heavy_check_mark:
 
 # Music
 Music ID | Description | Relative to | FMOD Event Name | Done
 --- | --- | --- | --- | ---
-**village_st** | Music for non-combat situations in the Village level | Environment (Level 1 - Village) | `event:/Ambiance/Peacefull_AMB_sound` | :heavy_check_mark: **NOT USED**
-**hell_st** | Music for non-combat situations in the Hell level | Environment (Level 2 - Hell) | | :white_check_mark:
+**village_st** | Music for non-combat situations in the Village level | [Environment (Level 1 - Village)](./World-and-Levels#level-1-village) | `event:/Ambiance/Peacefull_AMB_sound` | :heavy_check_mark: **NOT USED**
+**hell_st** | Music for non-combat situations in the Hell level | [Environment (Level 2 - Hell)](./World-and-Levels#level-2-hell) | | :white_check_mark:
 **combat_st** | Music for combat situations | Environment | `event:/Ambiance/musica geral` | :heavy_check_mark:
