@@ -29,7 +29,11 @@ All the special abilities have to be unlocked before they can be used. Each abil
 
 ![Akira Concept Art](https://i.postimg.cc/1RLmfsfk/Akira-Final.jpg)
 
-#### [3D Model](https://github.com/Octanas/Hellish/wiki/Models-and-Animations#main-character)
+#### Assets
+
+* [3D Model](https://github.com/Octanas/Hellish/wiki/Models-and-Animations#main-character)
+* [Sounds](https://github.com/Octanas/Hellish/wiki/Sound)
+
 ## Enemies
 ### Fire Demon
 
@@ -42,7 +46,10 @@ The **Fire Demon** is a simple humanoid demon that attacks the player by throwin
 
 ![Fire Demon Concept Art](https://i.postimg.cc/HW0Z7txT/referencia-1rrrr.jpg)
 
-#### [3D Model](https://github.com/Octanas/Hellish/wiki/Models-and-Animations#fire-demon)
+#### Assets
+
+* **[3D Model](https://github.com/Octanas/Hellish/wiki/Models-and-Animations#fire-demon)**
+* **[Sounds](https://github.com/Octanas/Hellish/wiki/Sound)**
 
 ### Flying Demon
 
@@ -55,8 +62,10 @@ The **Flying Demon** is a humanoid demon that has wings and flies. It hovers at 
 
 ![Flying Demon Concept Art](https://i.postimg.cc/WbhZP2xx/female-demon-final.jpg)
 
-#### [3D Model](https://github.com/Octanas/Hellish/wiki/Models-and-Animations#purple-demon)
+#### Assets
 
+* **[3D Model](https://github.com/Octanas/Hellish/wiki/Models-and-Animations#purple-demon)**
+* **[Sounds](https://github.com/Octanas/Hellish/wiki/Sound)**
 
 ### Gurēto Oni (Boss Demon)
 
@@ -77,4 +86,7 @@ His melee attack and stomp states should be uninterruptable. To show damage take
 
 ![Gurēto Oni Concept Art](https://i.postimg.cc/wMSjzdmd/boss.jpg)
 
-#### [3D Model](https://github.com/Octanas/Hellish/wiki/Models-and-Animations#boss-final)
+#### Assets
+
+* **[3D Model](https://github.com/Octanas/Hellish/wiki/Models-and-Animations#boss-final)**
+* **[Sounds](https://github.com/Octanas/Hellish/wiki/Sound)**
