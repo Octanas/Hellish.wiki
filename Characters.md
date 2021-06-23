@@ -58,7 +58,7 @@ The **Flying Demon** is a humanoid demon that has wings and flies. It hovers at 
 #### [3D Model](https://github.com/Octanas/Hellish/wiki/Models-and-Animations#purple-demon)
 
 
-### Gurēto Oni (Boss)
+### Gurēto Oni (Boss Demon)
 
 **Gurēto Oni** is the great demon that once tried to transform Akira into a demon.
 
