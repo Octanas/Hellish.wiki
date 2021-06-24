@@ -16,6 +16,7 @@ Dodge Roll | Ctrl | Button East
 Leap | Shift | Left Shoulder
 Fire Wall| T | Left Trigger
 Fire Breath | G | Right Trigger
+Open Chests | E | ?
 Camera Look |Mouse Cursor |Right Stick
 
 ## Mechanics
@@ -26,18 +27,24 @@ The player can walk in any direction using the WASD keys or the left stick, depe
 * Sprint 
 
 ### Jumping
+![Jumping](https://i.postimg.cc/0QH3NygM/JUMP.png)
+
 The player is allowed to jump if and only if Akira is in one of the moving states, if other mechanics are active, jump request  will be ignored. When the space key is pressed, the player will perform a jump according to the direction and velocity that the player has in that moment.
 
 #### Jumping Down
 When Akira is near a cliff and his velocity is zero, if the space key is pressed, a unique jump will be performed. 
 
 ### Grab ledge/Climb
+![Grab ledge/Climb](https://i.postimg.cc/ydHZMFpv/LEDGE.png)
+
 When falling or jumping around, if Akira reaches a ledge, he automatically grabs it and can climb it if the space key is pressed.
 
 ### Equip/Unequip Weapon
 Throught the gameplay, Akira will acquire a katana, which can be equiped and unequiped by pressing X key.
 
 ### Attack
+![Attack](https://i.postimg.cc/NG8t41wp/ATTACK1.png)
+
 Akira is capable of two types of attacks:
 * hand-to-hand attack
 * slash attack, with Akira's katana
@@ -45,16 +52,34 @@ Akira is capable of two types of attacks:
 Besides the basic attack, the player can continuously perfom a heavy attack (combo), by attacking again after the basic attak is done.
 
 ### Dodge Roll
+![Dodge Roll](https://i.postimg.cc/L81HKG13/DODGE-ROOL.png)
+
 ...
 
 ### Player Abilities
 #### Leap
+![Leap](https://i.postimg.cc/QtR2bd6L/STOMP.png)
+
 ...
 
 #### Fire Wall
+![Fire Wall](https://i.postimg.cc/GmK1CrpY/FIRE-WALL.png)
+
 ...
 
 #### Fire Breath
+![Fire Breath](https://i.postimg.cc/y8sztW7s/FIRE-BREATH.png)
+
+...
+
+#### Open Chests
+![Open Chests](https://i.postimg.cc/X7hsBzDh/CHESTS.png)
+
+...
+
+#### Zipline
+![Zipline](https://i.postimg.cc/vH1zyvHv/ZIP.png)
+
 ...
 
 ### Camera Look
