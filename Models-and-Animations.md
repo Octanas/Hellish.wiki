@@ -6,11 +6,40 @@
 
 ![Akira Model](https://i.imgur.com/jNk6Ihy.png)
 
+### Animations
+* Idle
+* Walk
+* Run
+* Jump Down
+* Jump Up
+* Dodge Roll
+* Hanging
+* Climb
+* Zipline Swing
+* Attack Kick
+* Attack Punch
+* Sword Attack Slash
+* Sword Attack Combo
+* Fire Wall
+* Leap
+* Breathe Fire
+* Hit Reaction
+* Death
+
 ## [Fire Demon](./Characters#fire-demon)
 
 ### Model
 
 ![Fire Demon Model](https://imgur.com/gruogfi.png)
+
+### Animations
+* Idle
+* Walk
+* Run
+* Run Attack Stance
+* Fire Ball Attack
+* Hit Reaction
+* Death
 
 ## [Flying Demon](./Characters#flying-demon)
 
@@ -18,11 +47,27 @@
 
 ![Flying Demon Model](https://imgur.com/f3W3tsq.png)
 
+### Animations
+* Idle (also used for movement)
+* Lunge Attack
+* Hit Reaction
+* Death
+
 ## [Gurēto Oni (Boss Demon)](./Characters#gur%C4%93to-oni-boss-demon)
 
 ### Model
 
 ![Boss Demon Model](https://i.postimg.cc/wj06BHXd/Capturar.png)
+
+### Animations
+* Idle
+* Walk
+* Taunt
+* Melee Attack
+* Magic Attack
+* Stomp
+* Hit Reaction
+* Death
 
 # Scenario
 
