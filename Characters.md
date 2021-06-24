@@ -47,7 +47,7 @@ All the special abilities have to be unlocked before they can be used. Each abil
 
 #### Assets
 
-* [3D Model](https://github.com/Octanas/Hellish/wiki/Models-and-Animations#main-character)
+* [3D Model](https://github.com/Octanas/Hellish/wiki/Models-and-Animations#akira)
 * [Sounds](https://github.com/Octanas/Hellish/wiki/Sound)
 
 ## Enemies

@@ -1,37 +1,52 @@
-# **Models**
-## Main Character
+# Characters
 
-![](https://i.imgur.com/jNk6Ihy.png)
+## [Akira](./Characters#akira)
 
-## Enemies
-### Fire Demon
-![](https://imgur.com/gruogfi.png)
-### Purple Demon
-![](https://imgur.com/f3W3tsq.png)
-### Boss Final
-[![Capturar.png](https://i.postimg.cc/wj06BHXd/Capturar.png)](https://postimg.cc/k2Rrj0Yj)
+### Model
 
-## Scenario
-### Level 1
-![](https://imgur.com/hUlHtbS.png)
-![](https://imgur.com/gLFWqss.png)
-![](https://imgur.com/ZldLwyT.png)
-![](https://imgur.com/tTcZTVV.png)
-![](https://imgur.com/aCXq7my.png)
-![](https://imgur.com/pzmh4U8.png)
-![](https://imgur.com/IkIS8cU.png)
-![](https://imgur.com/qDip9ei.png)
-![](https://imgur.com/wH80Wl7.png)
-![](https://imgur.com/ux0UhgV.png)
-![](https://imgur.com/ZV8bIa8.png)
-[![poco.png](https://i.postimg.cc/nrGPn2J9/poco.png)](https://postimg.cc/30WBBgW3)
-[![templo.png](https://i.postimg.cc/XqSRjXBm/templo.png)](https://postimg.cc/xJ5xgfR3)
-### Level 2
-[![Capturar.png](https://i.postimg.cc/fLg5K86P/Capturar.png)](https://postimg.cc/R6KcCLC1)
-[![arvore-destruida.png](https://i.postimg.cc/qRnF50DL/arvore-destruida.png)](https://postimg.cc/47fwKCg7)
-[![ponte-destruida.png](https://i.postimg.cc/FFyqbrLF/ponte-destruida.png)](https://postimg.cc/dD04wK6g)
-[![templo-destruido.png](https://i.postimg.cc/0QxG9s2Z/templo-destruido.png)](https://postimg.cc/CZPn498f)
-[![pontevilades.png](https://i.postimg.cc/P5w1ZxC2/pontevilades.png)](https://postimg.cc/hXKJRKbd)
-[![Capturar3.png](https://i.postimg.cc/8Cxmf7M8/Capturar3.png)](https://postimg.cc/CZHqWLcJ)
-[![Capturar2.png](https://i.postimg.cc/7Y785zz4/Capturar2.png)](https://postimg.cc/2VzXJVT9)
-[![Capturar4.png](https://i.postimg.cc/nhpFZ2Pg/Capturar4.png)](https://postimg.cc/kBY3vQ9v)
+![Akira Model](https://i.imgur.com/jNk6Ihy.png)
+
+## [Fire Demon](./Characters#fire-demon)
+
+### Model
+
+![Fire Demon Model](https://imgur.com/gruogfi.png)
+
+## [Flying Demon](./Characters#flying-demon)
+
+### Model
+
+![Flying Demon Model](https://imgur.com/f3W3tsq.png)
+
+## [Gurēto Oni (Boss Demon)](./Characters#gur%C4%93to-oni-boss-demon)
+
+### Model
+
+![Boss Demon Model](https://i.postimg.cc/wj06BHXd/Capturar.png)
+
+# Scenario
+
+## Level 1
+![Tree 1](https://imgur.com/hUlHtbS.png)
+![Tree 2](https://imgur.com/gLFWqss.png)
+![Tree Stump](https://imgur.com/ZldLwyT.png)
+![Rock 1](https://imgur.com/tTcZTVV.png)
+![Rock 2](https://imgur.com/aCXq7my.png)
+![Islands](https://imgur.com/pzmh4U8.png)
+![House](https://imgur.com/IkIS8cU.png)
+![Chest](https://imgur.com/qDip9ei.png)
+![Broken Hanging Bridge](https://imgur.com/wH80Wl7.png)
+![Hanging Bridge](https://imgur.com/ux0UhgV.png)
+![Bridge](https://imgur.com/ZV8bIa8.png)
+![Well](https://i.postimg.cc/nrGPn2J9/poco.png)
+![Temple](https://i.postimg.cc/XqSRjXBm/templo.png)
+
+## Level 2
+![Destroyed House](https://i.postimg.cc/fLg5K86P/Capturar.png)
+![Dead Tree](https://i.postimg.cc/qRnF50DL/arvore-destruida.png)
+![Destroyed Hanging Bridge](https://i.postimg.cc/FFyqbrLF/ponte-destruida.png)
+![Destroyed Temple](https://i.postimg.cc/0QxG9s2Z/templo-destruido.png)
+![Destroyed Bridge](https://i.postimg.cc/P5w1ZxC2/pontevilades.png)
+![Destroyed Well](https://i.postimg.cc/8Cxmf7M8/Capturar3.png)
+![Destroyed Broken Hanging Bridge](https://i.postimg.cc/7Y785zz4/Capturar2.png)
+![Dark Islands](https://i.postimg.cc/nhpFZ2Pg/Capturar4.png)
