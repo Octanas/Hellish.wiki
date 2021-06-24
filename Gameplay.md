@@ -16,7 +16,7 @@ Dodge Roll | Ctrl | Button East
 Leap | Shift | Left Shoulder
 Fire Wall| T | Left Trigger
 Fire Breath | G | Right Trigger
-Open Chests | E | ?
+Open Chests | E | Button North
 Camera Look |Mouse Cursor |Right Stick
 
 ## Mechanics
