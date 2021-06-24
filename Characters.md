@@ -1,5 +1,3 @@
-# Characters
-
 ## Akira
 
 **Akira** is a skilled demon slayer swordsman who dedicated his whole life to ridding the world of hell beasts.
@@ -25,6 +23,24 @@ All the special abilities have to be unlocked before they can be used. Each abil
 * **Leap** - Jump further than normally and land, forming a surface of fire that damages opponents standing on it
 * **Fire Breath** - Spit fire from your mouth and continuously damage enemies standing in front of it
 
+#### States
+* Movement
+* Attack (with or without sword)
+* Hit Reaction
+* Dodge roll
+* Jump
+* Hang
+* Climb
+* Fall
+* Swing Zipline
+* Leap
+* Fire Wall
+* Breathe Fire
+* Death
+
+![Akira State Machine 1](./resources/AkiraStateMachine1.png)
+![Akira State Machine 2](./resources/AkiraStateMachine2.png)
+
 #### Concept Art
 
 ![Akira Concept Art](https://i.postimg.cc/1RLmfsfk/Akira-Final.jpg)
@@ -42,6 +58,14 @@ The **Fire Demon** is a simple humanoid demon that attacks the player by throwin
 #### Attacks
 * **Fire Ball** - Attack from distance with fire balls
 
+#### States
+* Movement
+* Attack
+* Hit Reaction
+* Death
+
+![Fire Demon State Machine](./resources/FireDemonStateMachine.png)
+
 #### Concept Art
 
 ![Fire Demon Concept Art](https://i.postimg.cc/HW0Z7txT/referencia-1rrrr.jpg)
@@ -57,6 +81,14 @@ The **Flying Demon** is a humanoid demon that has wings and flies. It hovers at 
 
 #### Attacks
 * **Lunge** - Move quickly towards the player, with a slow recovery back to idle state
+
+#### States
+* Movement
+* Attack
+* Hit Reaction
+* Death
+
+![Flying Demon State Machine](./resources/FlyingDemonStateMachine.png)
 
 #### Concept Art
 
@@ -81,6 +113,18 @@ His melee attack and stomp states should be uninterruptable. To show damage take
 * **Melee Attack** - Sequence of 2 sideways strikes with the club, ending with a strongers downwards blow
 * **Fire Ball** - When the player is too far away to strike, throw a fireball at him
 * **Stomp** - Strong stomp on the ground that does not damage but stuns any character that's in the attack's range (player or other enemies)
+
+#### States
+* Idle
+* Moving
+* Attack (uninterruptable)
+* Magic Attack
+* Stomp (uninterruptable)
+* Taunt
+* Hit Reaction
+* Death
+
+![Boss Demon State Machine](./resources/BossDemonStateMachine.png)
 
 #### Concept Art
 
