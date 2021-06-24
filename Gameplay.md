@@ -9,7 +9,7 @@ Action |Keyboard & Mouse |Gamepad
 :---: |:---: |:---:
 Move  | W (Up) <br>S (Down)<br>A (Left)<br>D (Right) |Left Stick
 Jump |Space | Button South
-Grab ledge/Climb |Space | Button South
+Climb |Space | Button South
 Equip/Unequip Weapon | X | D-pad Down
 Attack |Left Mouse Button |Button West
 Dodge Roll | Ctrl | Button East
