@@ -27,7 +27,7 @@ The player can walk in any direction using the WASD keys or the left stick, depe
 * Sprint 
 
 ### Jumping
-![Jumping](https://i.postimg.cc/0QH3NygM/JUMP.png)
+![Jumping](https://i.postimg.cc/sXBsV8Bc/JUMP.png)
 
 The player is allowed to jump if and only if Akira is in one of the moving states, if other mechanics are active, jump request  will be ignored. When the space key is pressed, the player will perform a jump according to the direction and velocity that the player has in that moment.
 
