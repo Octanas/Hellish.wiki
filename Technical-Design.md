@@ -1,7 +1,7 @@
 ## Game Engine
 This game was made in Unity, a very popular game engine for both 2D and 3D games. We chose this game engine because all members of the developer team had already worked with Unity for the first assignment, and because of the wide array of support material due to it's popularity.
 
-# Ai
+# AI
 There were 2 main AIs developed for this game, one for the Boss enemy and one used for both the regular and the flying enemy.
 ## Regular AI
 In the beginning, the enemies can't see the player, and they are only able to see him if the player is at front (within a 180º angle) at a distance shorter than 50 and without obstacles blocking his line of sight, or if he is attacked by the player, thus enabling the player to do sneak attacks.
