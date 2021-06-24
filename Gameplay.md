@@ -75,12 +75,12 @@ Dodge-roll mechanic is a vital part of this game, Akira can dodge attacks and ro
 #### Open Chests
 ![Open Chests](https://i.postimg.cc/HkLKDM80/CHESTS.png)
 
-...
+Throughout the game Akira can find chests that contain abilities and other power-ups, the chests can be opened with E or north button.
 
 #### Zipline
 ![Zipline](https://i.postimg.cc/vH1zyvHv/ZIP.png)
 
-...
+When bridges are broken or when the player wants an alternative to the longer paths of going from island to island, there are some points where Akira can hang himself on ziplines, just stand near to the rope and jump towards it.
 
 ### Camera Look
 The camera moves with the mouse cursor or with the right stick. If you want to look at a specific direction you need to point the cursor at it.
