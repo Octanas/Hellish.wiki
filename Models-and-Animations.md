@@ -7,24 +7,24 @@
 ![Akira Model](https://i.imgur.com/jNk6Ihy.png)
 
 ### Animations
-* Idle
-* Walk
-* Run
-* Jump Down
-* Jump Up
-* Dodge Roll
-* Hanging
-* Climb
-* Zipline Swing
-* Attack Kick
-* Attack Punch
-* Sword Attack Slash
-* Sword Attack Combo
-* Fire Wall
-* Leap
-* Breathe Fire
-* Hit Reaction
-* Death
+- [x] Idle
+- [x] Walk
+- [x] Run
+- [x] Jump Down
+- [x] Jump Up
+- [x] Dodge Roll
+- [x] Hanging
+- [x] Climb
+- [x] Zipline Swing
+- [x] Attack Kick
+- [x] Attack Punch
+- [x] Sword Attack Slash
+- [x] Sword Attack Combo
+- [x] Fire Wall
+- [x] Leap
+- [x] Breathe Fire
+- [x] Hit Reaction
+- [x] Death
 
 ## [Fire Demon](./Characters#fire-demon)
 
@@ -33,13 +33,13 @@
 ![Fire Demon Model](https://imgur.com/gruogfi.png)
 
 ### Animations
-* Idle
-* Walk
-* Run
-* Run Attack Stance
-* Fire Ball Attack
-* Hit Reaction
-* Death
+- [x] Idle
+- [x] Walk
+- [x] Run
+- [x] Run Attack Stance
+- [x] Fire Ball Attack
+- [x] Hit Reaction
+- [x] Death
 
 ## [Flying Demon](./Characters#flying-demon)
 
@@ -48,10 +48,10 @@
 ![Flying Demon Model](https://imgur.com/f3W3tsq.png)
 
 ### Animations
-* Idle (also used for movement)
-* Lunge Attack
-* Hit Reaction
-* Death
+- [x] Idle (also used for movement)
+- [x] Lunge Attack
+- [x] Hit Reaction
+- [x] Death
 
 ## [Gurēto Oni (Boss Demon)](./Characters#gur%C4%93to-oni-boss-demon)
 
@@ -60,14 +60,14 @@
 ![Boss Demon Model](https://i.postimg.cc/wj06BHXd/Capturar.png)
 
 ### Animations
-* Idle
-* Walk
-* Taunt
-* Melee Attack
-* Magic Attack
-* Stomp
-* Hit Reaction
-* Death
+- [x] Idle
+- [x] Walk
+- [x] Taunt
+- [x] Melee Attack
+- [x] Magic Attack
+- [x] Stomp
+- [x] Hit Reaction
+- [x] Death
 
 # Scenario
 
