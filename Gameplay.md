@@ -32,7 +32,7 @@ The player can walk in any direction using the WASD keys or the Left Stick, depe
 The player can jump if and only if Akira is in one of the moving states, if other mechanics are active, the jump request will be ignored. When the Space key or the South Button is pressed, the player will perform a jump according to the direction and speed Akira has at that moment.
 
 #### Jumping Down
-When Akira is near a cliff and his velocity is zero, if the space key or button south is pressed, a unique jump will be performed. 
+When Akira is near a cliff and his velocity is zero, if the Space key or the South Button is pressed, a unique jump will be performed. 
 
 ### Grab ledge/Climb
 ![Grab ledge/Climb](https://i.postimg.cc/ydHZMFpv/LEDGE.png)
