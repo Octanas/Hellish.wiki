@@ -13,15 +13,15 @@ Grab ledge/Climb |Space | Button South
 Equip/Unequip Weapon | X | D-pad Down
 Attack |Left Mouse Button |Button West
 Dodge Roll | Ctrl | Button East
-Leap | Shift | Left Shoulder
 Fire Wall| T | Left Trigger
+Leap | Shift | Left Shoulder
 Fire Breath | G | Right Trigger
 Open Chests | E | Button North
 Camera Look |Mouse Cursor |Right Stick
 
 ## Mechanics
 ### Moving
-The player can walk in any direction using the WASD keys or the left stick, depending on the time the keys are pressed, the player can be in one of this states respectively:
+The player can walk in any direction using the WASD keys or the Left Stick, depending on the time the keys are pressed, the player can be in one of this states respectively:
 * Idle 
 * Walk 
 * Sprint 
@@ -29,7 +29,7 @@ The player can walk in any direction using the WASD keys or the left stick, depe
 ### Jumping
 ![Jumping](https://i.postimg.cc/sXBsV8Bc/JUMP.png)
 
-The player can jump if and only if Akira is in one of the moving states, if other mechanics are active, the jump request will be ignored. When the space key is pressed, the player will perform a jump according to the direction and speed the player has at that moment.
+The player can jump if and only if Akira is in one of the moving states, if other mechanics are active, the jump request will be ignored. When the Space key or the South Button is pressed, the player will perform a jump according to the direction and speed Akira has at that moment.
 
 #### Jumping Down
 When Akira is near a cliff and his velocity is zero, if the space key or button south is pressed, a unique jump will be performed. 
@@ -49,33 +49,35 @@ Akira is capable of two types of attacks:
 * hand-to-hand attack
 * slash attack, with Akira's katana
 
-Besides the basic attack, the player can perfom a heavy attack (combo), by attacking again after the basic attak is done.
+Besides the basic attack, the player can perfom a heavy attack (combo), by attacking again after the basic attack is done.
 
 ### Dodge Roll
 ![Dodge Roll](https://i.postimg.cc/L81HKG13/DODGE-ROOL.png)
 
-Dodge-roll mechanic is a vital part of this game, Akira can dodge attacks and roll in the direction the player wants by pressing either ctrl or button East.
+The Dodge-roll mechanic is a vital part of this game, Akira can dodge attacks and roll in the direction desired by the player by pressing the Ctrl or East Button. This mechanism does not work while jumping or in the middle of an attack.
 
 ### Player Abilities
-#### Leap
-![Leap](https://i.postimg.cc/QtR2bd6L/STOMP.png)
-
-...
-
 #### Fire Wall
 ![Fire Wall](https://i.postimg.cc/GmK1CrpY/FIRE-WALL.png)
 
-...
+With the sword mounted, pressing T or the Left Trigger, Akira can form a wall of fire that damages opponents who touch it.
+
+#### Leap
+![Leap](https://i.postimg.cc/QtR2bd6L/STOMP.png)
+
+By pressing Shift or Left Shoulder, jump farther than you normally would, and when you land with just the power of Akira's punch on the ground, a surface of fire appears and damages any opponent that stands on it.
+
 
 #### Fire Breath
 ![Fire Breath](https://i.postimg.cc/y8sztW7s/FIRE-BREATH.png)
 
-...
+Spit fire from your mouth and continuously damage enemies standing in front of it by pressing G or Right Trigger.
+
 
 #### Open Chests
 ![Open Chests](https://i.postimg.cc/HkLKDM80/CHESTS.png)
 
-Throughout the game Akira can find chests that contain abilities and other power-ups, the chests can be opened with E or north button.
+Throughout the game Akira can find chests that contain abilities and other power-ups, the chests can be opened with E or North Button.
 
 #### Zipline
 ![Zipline](https://i.postimg.cc/vH1zyvHv/ZIP.png)
