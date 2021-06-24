@@ -85,6 +85,12 @@
 ![Bridge](https://imgur.com/ZV8bIa8.png)
 ![Well](https://i.postimg.cc/nrGPn2J9/poco.png)
 ![Temple](https://i.postimg.cc/XqSRjXBm/templo.png)
+![Zipline](./resources/ZiplineModel.png)
+![Health Pick Up](./resources/HealthPickUp.png)
+![Mana Pick Up](./resources/ManaPickUp.png)
+![Fire Wall Pick Up](./resources/FireWallPickUp.png)
+![Leap Pick Up](./resources/LeapPickUp.png)
+![Fire Breath Pick Up](./resources/FireBreathPickUp.png)
 
 ## Level 2
 ![Destroyed House](https://i.postimg.cc/fLg5K86P/Capturar.png)
