@@ -73,7 +73,7 @@ Besides the basic attack, the player can continuously perfom a heavy attack (com
 ...
 
 #### Open Chests
-![Open Chests](https://i.postimg.cc/X7hsBzDh/CHESTS.png)
+![Open Chests](https://i.postimg.cc/HkLKDM80/CHESTS.png)
 
 ...
 
