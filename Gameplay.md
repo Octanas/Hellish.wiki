@@ -43,7 +43,7 @@ When falling or jumping around, if Akira reaches a ledge, he automatically grabs
 Throught the gameplay, Akira will acquire a katana, which can be equiped and unequiped by pressing X key.
 
 ### Attack
-![Attack](https://i.postimg.cc/NG8t41wp/ATTACK1.png)
+![Attack](https://i.postimg.cc/hj8Q0fr6/ATTACK1.png)
 
 Akira is capable of two types of attacks:
 * hand-to-hand attack
