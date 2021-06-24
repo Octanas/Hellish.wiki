@@ -1,5 +1,5 @@
 # Gameplay
-...
+The player controls Akira, a man seeking for revenge, playing the game consists of exploring an open world to gain new abilities, fighting demons along the way and as the final battle facing the most dangerous demon of all.
 
 ## Controls
 Hellish is game that can be played with keyboard and mouse or with gamepad.
@@ -29,7 +29,7 @@ The player can walk in any direction using the WASD keys or the left stick, depe
 ### Jumping
 ![Jumping](https://i.postimg.cc/sXBsV8Bc/JUMP.png)
 
-The player is allowed to jump if and only if Akira is in one of the moving states, if other mechanics are active, jump request  will be ignored. When the space key is pressed, the player will perform a jump according to the direction and velocity that the player has in that moment.
+The player can jump if and only if Akira is in one of the moving states, if other mechanics are active, the jump request will be ignored. When the space key is pressed, the player will perform a jump according to the direction and speed the player has at that moment.
 
 #### Jumping Down
 When Akira is near a cliff and his velocity is zero, if the space key is pressed, a unique jump will be performed. 
@@ -37,10 +37,10 @@ When Akira is near a cliff and his velocity is zero, if the space key is pressed
 ### Grab ledge/Climb
 ![Grab ledge/Climb](https://i.postimg.cc/ydHZMFpv/LEDGE.png)
 
-When falling or jumping around, if Akira reaches a ledge, he automatically grabs it and can climb it if the space key is pressed.
+When falling or jumping around, if Akira reaches a ledge, he automatically grabs it and can climb it if the space key or button south is pressed.
 
 ### Equip/Unequip Weapon
-Throught the gameplay, Akira will acquire a katana, which can be equiped and unequiped by pressing X key.
+Throughout the gameplay, Akira can choose whether to remain unarmed or use his katana. The katana can be equipped and unequipped by pressing X or D-pad Down.
 
 ### Attack
 ![Attack](https://i.postimg.cc/hj8Q0fr6/ATTACK1.png)
@@ -49,7 +49,7 @@ Akira is capable of two types of attacks:
 * hand-to-hand attack
 * slash attack, with Akira's katana
 
-Besides the basic attack, the player can continuously perfom a heavy attack (combo), by attacking again after the basic attak is done.
+Besides the basic attack, the player can perfom a heavy attack (combo), by attacking again after the basic attak is done.
 
 ### Dodge Roll
 ![Dodge Roll](https://i.postimg.cc/L81HKG13/DODGE-ROOL.png)
