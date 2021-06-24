@@ -98,9 +98,9 @@
 
 ### Bridges
 
+![Broken Hanging Bridge](https://imgur.com/wH80Wl7.png)
 ![Hanging Bridge](https://imgur.com/ux0UhgV.png)
 ![Bridge](https://imgur.com/ZV8bIa8.png)
-![Broken Hanging Bridge](https://imgur.com/wH80Wl7.png)
 
 ### Well
 
@@ -144,9 +144,9 @@
 
 ### Bridges
 
-![Destroyed Broken Hanging Bridge](https://i.postimg.cc/7Y785zz4/Capturar2.png)
 ![Destroyed Hanging Bridge](https://i.postimg.cc/FFyqbrLF/ponte-destruida.png)
 ![Destroyed Bridge](https://i.postimg.cc/P5w1ZxC2/pontevilades.png)
+![Destroyed Broken Hanging Bridge](https://i.postimg.cc/7Y785zz4/Capturar2.png)
 
 ### Temple
 
