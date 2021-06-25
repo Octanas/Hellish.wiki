@@ -17,15 +17,15 @@ Here, we present how the scenery we envisioned for the first level was initially
 
 As you can see, the version in-game didn't differ much from the final mockup. Each island is decorated with natural elements such as rocks, boulders and trees. The main island, where the boss encounter takes place, is supposed to give the idea that people live in it - it has some houses with a small river stream that crosses the island. 
 
-Imagem da ilha principal
+![Main Island Screenshot](./resources/main.png)
 
 Since Japanese culture plays a big role in the design of these assets, one island, in particular, has a temple. It is not located directly on the main path and it is mostly there to reward the player for deciding to explore more than the path that is in front of him. One of the chests hidden in the scene is located right behind the temple. After the player is done, he can take the zipline back to the main island.
 
-Imagem do Templo
+![Temple Screenshot](./resources/temple.png)
 
 Talking about chests, one of them is hidden in a very interesting and unique place. One of the islands has a waterfall that goes down into the abyss. What the player doesn't know is that the waterfall is covering an entrance to a cavern. In there, there is a chest containing the ability that deals the most damage in the game. To get to the entrance, the player needs to slowly go through a platform challenge. It is very easy to slide and fall but the reward is worth it. 
 
-Imagem da Ilha da cascata
+![Waterfall Screenshot](./resources/waterfall.png)
 
 ## Level 2 (Hell)
 
@@ -39,4 +39,6 @@ For level 2, we want the player to slowly recognize where he is. Level 2 scene i
 
 ![Level 2 Screenshot](https://i.postimg.cc/3NsL0pJV/Capturar.png)
 
-Imagem da main island lado a lado com a do templo.
+![Main Island 2 Screenshot](./resources/main2.png)
+
+![Temple 2 Screenshot](./resources/temple2.png)
