@@ -20,7 +20,7 @@ All the special abilities have to be unlocked before they can be used. Each abil
 
 
 #### Special Abilities
-* **Fire Wall** - Using the sword, Form a fire wall that damages opponents that touch it
+* **Fire Wall** - Using the sword, form a fire wall that damages opponents that touch it
 * **Leap** - Jump further than normally and land, forming a surface of fire that damages opponents standing on it
 * **Fire Breath** - Spit fire from your mouth and continuously damage enemies standing in front of it
 
