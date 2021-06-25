@@ -1,5 +1,9 @@
 ## Level 1 (Village)
 
+Akira's journey begins on a cluster of floating islands above a thick area of clouds and fog. Some islands are connected, some are in a jumping distance and, last, there are zip lines connecting some of the islands which the player can ride on and interpret as a no-turning-back point. 
+
+Here, we present how the scenery we envisioned for the first level was initially thought and design as well as how it is implemented in the game:
+
 ### Mockup
 ![Level 1 Mockup](./resources/level_1_mockup.png)
 
@@ -10,7 +14,21 @@
 
 [![unknown.png](https://i.postimg.cc/mDRBCzhc/unknown.png)](https://postimg.cc/HJSqCLwH)
 
+As you can see, the version in-game didn't differ much from the final mockup. Each island is decorated with natural elements such as rocks, boulders and trees. The main island, where the boss encounter takes place, is supposed to give the idea that people live in it - it has some houses with a small river stream that crosses the island. 
+
+Imagem da ilha principal
+
+Since the Japanese cultures play a big role in the design of these assets, one island, in particular, has a temple. It is not located directly on the main path and it is mostly there to reward the player for deciding to explore more than the path that is in front of him. One of the chests hidden in the scene is located right behind the temple. After the player is done, he can take the zip line to go back to the main island.
+
+Imagem do Templo
+
+Talking about chests, one of them is hidden in a very interesting and unique place. One of the islands has a waterfall that goes down into the abyss. What the player doesn't know is that the waterfall is covering an entrance to a cavern. In there, there is a chest containing the ability that deals the most damage in the game. To get to the entrance, the player needs to slowly go through a platform challenge. It is very easy to slide and fall but the reward is worth it. 
+
+Imagem da Ilha da cascata
+
 ## Level 2 (Hell)
+
+For level 2, we want the player to realize recognize slowly where he is. Level 2 scene is a destroyed, dark and hellish version of the first scene. Where once run water, now runs boiling lava. The trees are dead, boulders are smeared, the bridges are destroyed and the houses, as well as the temple, are crumbling. It's a hard view, but oh well, it's Hell!
 
 ### Final Level Design of Level 2
 
@@ -19,3 +37,5 @@
 ### Final Level 2
 
 [![Capturar.png](https://i.postimg.cc/3NsL0pJV/Capturar.png)](https://postimg.cc/YLxNJvFz)
+
+Imagem da main island lado a lado com a do templo.
