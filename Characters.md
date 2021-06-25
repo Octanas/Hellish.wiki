@@ -16,7 +16,8 @@ All the special abilities have to be unlocked before they can be used. Each abil
 * **Punch (without sword)** - Simple punch that damages opponent when contact is made
 * **High Kick (without sword)** - Kick that damages opponent when contact is made; this has to be performed right after the punch, it cannot be done isolated
 * **Simple Slash (with sword)** - Single slice with sword that damages opponent when contact is made
-* **Slash Combo (with sword)** - Succession of 2 sword slices and a final stronger downward slice
+* **Slash Combo (with sword)** - Succession of 2 sword slices and a final stronger downward slice; this has to be performed right after the simple slash, it cannot be done isolated
+
 
 #### Special Abilities
 * **Fire Wall** - Using the sword, Form a fire wall that damages opponents that touch it
@@ -110,7 +111,7 @@ He should randomly do a taunt animation, during which the player will have the c
 His melee attack and stomp states should be uninterruptable. To show damage taken during these states, the model should have some kind of indication (change color, highlight, etc).
 
 #### Attacks
-* **Melee Attack** - Sequence of 2 sideways strikes with the club, ending with a strongers downwards blow
+* **Melee Attack** - Sequence of 2 sideways strikes with the club, ending with a stronger downwards blow
 * **Fire Ball** - When the player is too far away to strike, throw a fireball at him
 * **Stomp** - Strong stomp on the ground that does not damage but stuns any character that's in the attack's range (player or other enemies)
 
