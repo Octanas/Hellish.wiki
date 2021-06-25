@@ -32,6 +32,8 @@
 
 #### Leap
 
+From [Mirza Beig's Inferno VFX](https://assetstore.unity.com/packages/vfx/particles/fire-explosions/inferno-vfx-50735)
+
 ![Leap](./resources/leap.png)
 
 ## [Fire Demon](./Characters#fire-demon)
@@ -41,6 +43,8 @@
 ![Fire Demon Model](https://imgur.com/gruogfi.png)
 
 #### Fire Ball
+
+From [Mirza Beig's Inferno VFX](https://assetstore.unity.com/packages/vfx/particles/fire-explosions/inferno-vfx-50735)
 
 ![Leap](./resources/fireball.png)
 
