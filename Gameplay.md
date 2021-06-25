@@ -18,6 +18,7 @@ Leap | Shift | Left Shoulder
 Fire Breath | G | Right Trigger
 Open Chests | E | Button North
 Camera Look |Mouse Cursor |Right Stick
+Pause | Esc | Start Button
 
 ## Mechanics
 ### Moving
@@ -57,6 +58,9 @@ Besides the basic attack, the player can perfom a heavy attack (combo), by attac
 The Dodge-roll mechanic is a vital part of this game, Akira can dodge attacks and roll in the direction desired by the player by pressing the Ctrl or East Button. This mechanism does not work while jumping or in the middle of an attack.
 
 ### Player Abilities
+
+Akira can unlock abilities scattered throughout the map to use during his fights.
+
 #### Fire Wall
 ![Fire Wall](https://i.postimg.cc/GmK1CrpY/FIRE-WALL.png)
 
@@ -82,7 +86,7 @@ Throughout the game Akira can find chests that contain abilities and other power
 #### Zipline
 ![Zipline](https://i.postimg.cc/vH1zyvHv/ZIP.png)
 
-When bridges are broken or when the player wants an alternative to the longer paths of going from island to island, there are some points where Akira can hang himself on ziplines, just stand near to the rope and jump towards it.
+When bridges are broken or when the player wants an alternative to the longer paths of going from island to island, there are some points where Akira can use ziplines, just stand near to the rope and jump towards it.
 
 ### Camera Look
 The camera moves with the mouse cursor or with the right stick. If you want to look at a specific direction you need to point the cursor at it.
