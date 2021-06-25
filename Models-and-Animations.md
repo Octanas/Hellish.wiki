@@ -92,6 +92,12 @@
 
 ![House](https://imgur.com/IkIS8cU.png)
 
+### Water Elements
+
+![River Stream](./resources/stream.png)
+
+![Waterfall](./resources/waterfall_close.png)
+
 ### Chest
 
 ![Chest](https://imgur.com/qDip9ei.png)
@@ -159,3 +165,7 @@
 ### Islands
 
 ![Dark Islands](https://i.postimg.cc/nhpFZ2Pg/Capturar4.png)
+
+### Lava
+
+![Lava](./resources/lava.png)
