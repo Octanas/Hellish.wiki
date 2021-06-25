@@ -1,4 +1,3 @@
-# Gameplay
 The player controls Akira, a man seeking for revenge. Playing the game consists of exploring an open world to gain new abilities, fighting demons along the way and as the final battle facing the most dangerous demon of all.
 
 ## Controls
