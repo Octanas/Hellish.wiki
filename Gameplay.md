@@ -59,7 +59,7 @@ The Dodge-roll mechanic is a vital part of this game, Akira can dodge attacks an
 
 ### Player Abilities
 
-Akira can unlock abilities scattered throughout the map to use during his fights.
+Akira can unlock abilities scattered throughout the map to use during his fights. Using these abilities consumes energy.
 
 #### Fire Wall
 ![Fire Wall](https://i.postimg.cc/GmK1CrpY/FIRE-WALL.png)
@@ -91,7 +91,7 @@ In these chests, four types of power-ups can be found:
 * Increase of the health bar
 * Increase of the energy bar
 
-The health and energy bar can both recover value if Akira is not hit for a certain period of time.
+The health and energy can both regenerate if Akira is not hit for a certain period of time.
 
 #### Zipline
 ![Zipline](https://i.postimg.cc/vH1zyvHv/ZIP.png)
