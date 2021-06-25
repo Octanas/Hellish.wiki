@@ -8,9 +8,9 @@ He can walk and run (input should be analog), jump and dodge roll.
 
 He can use ziplines placed in the environment and hang from certain ledges.
 
-He has regenerative health and stamina that he can improve with health and mana upgrades.
+He has regenerative health and stamina that he can improve with health and energy upgrades.
 
-All the special abilities have to be unlocked before they can be used. Each ability consumes a specific amount of mana, which also limits its use.
+All the special abilities have to be unlocked before they can be used. Each ability consumes a specific amount of energy, which also limits its use.
 
 #### Attacks
 * **Punch (without sword)** - Simple punch that damages opponent when contact is made
