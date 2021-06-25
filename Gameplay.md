@@ -78,7 +78,7 @@ By pressing Shift or Left Shoulder, jump farther than you normally would, and wh
 Spit fire from your mouth and continuously damage enemies standing in front of it by pressing G or Right Trigger.
 
 
-#### Open Chests
+### Open Chests
 ![Open Chests](https://i.postimg.cc/HkLKDM80/CHESTS.png)
 
 Throughout the game Akira can find chests that contain abilities and other power-ups, the chests can be opened with E or North Button.
@@ -93,7 +93,7 @@ In these chests, four types of power-ups can be found:
 
 The health and energy can both regenerate if Akira is not hit for a certain period of time.
 
-#### Zipline
+### Zipline
 ![Zipline](https://i.postimg.cc/vH1zyvHv/ZIP.png)
 
 When bridges are broken or when the player wants an alternative to the longer paths of going from island to island, there are some points where Akira can use ziplines, just stand near to the rope and jump towards it.
