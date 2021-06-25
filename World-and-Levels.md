@@ -4,7 +4,7 @@ Akira's journey begins on a cluster of floating islands above a thick area of cl
 
 ### Concept Art
 
-![Level 1 Concept Art](./resources/Village_CP.png)
+![Level 1 Concept Art](./resources/Village_CP.jpg)
 
 ### Mockup
 
@@ -37,7 +37,7 @@ For level 2, we want the player to slowly recognize where he is. Level 2 scene i
 
 ### Concept Art
 
-![Level 2 Concept Art](./resources/Hell_CP.png)
+![Level 2 Concept Art](./resources/Hell_CP.jpg)
 
 ### Final Level Design of Level 2
 
