@@ -2,6 +2,10 @@
 
 Akira's journey begins on a cluster of floating islands above a thick area of clouds and fog. Some islands are connected, some are in a jumping distance and, last, there are zip lines connecting some of the islands which the player can ride on and interpret as a no-turning-back point. 
 
+### Concept Art
+
+![Level 1 Concept Art](./resources/Village_CP.png)
+
 ### Mockup
 
 Here, we present how the scenery we envisioned for the first level was initially thought and design as well as how it is implemented in the game.
@@ -30,6 +34,10 @@ Talking about chests, one of them is hidden in a very interesting and unique pla
 ## Level 2 (Hell)
 
 For level 2, we want the player to slowly recognize where he is. Level 2 scene is a destroyed, dark and hellish version of the first scene. Where once run water, now runs boiling lava. The trees are dead, boulders are smeared, the bridges are destroyed and the houses, as well as the temple, are crumbling. It's a hard view, but oh well, it's Hell!
+
+### Concept Art
+
+![Level 2 Concept Art](./resources/Hell_CP.png)
 
 ### Final Level Design of Level 2
 
