@@ -28,7 +28,7 @@ Imagem da Ilha da cascata
 
 ## Level 2 (Hell)
 
-For level 2, we want the player to realize recognize slowly where he is. Level 2 scene is a destroyed, dark and hellish version of the first scene. Where once run water, now runs boiling lava. The trees are dead, boulders are smeared, the bridges are destroyed and the houses, as well as the temple, are crumbling. It's a hard view, but oh well, it's Hell!
+For level 2, we want the player to recognize slowly where he is. Level 2 scene is a destroyed, dark and hellish version of the first scene. Where once run water, now runs boiling lava. The trees are dead, boulders are smeared, the bridges are destroyed and the houses, as well as the temple, are crumbling. It's a hard view, but oh well, it's Hell!
 
 ### Final Level Design of Level 2
 
