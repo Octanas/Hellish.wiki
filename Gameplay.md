@@ -55,7 +55,7 @@ Besides the basic attack, the player can perfom a heavy attack (combo), by attac
 ### Dodge Roll
 ![Dodge Roll](https://i.postimg.cc/L81HKG13/DODGE-ROOL.png)
 
-The Dodge-roll mechanic is a vital part of this game, Akira can dodge attacks and roll in the direction desired by the player by pressing the Ctrl or East Button. This mechanism does not work while jumping or in the middle of an attack.
+The Dodge-roll mechanic is a vital part of this game, Akira can dodge attacks and roll in the direction desired by the player by pressing the Ctrl or East Button. This mechanism does not work while jumping.
 
 ### Player Abilities
 
