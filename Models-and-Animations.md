@@ -26,11 +26,23 @@
 - [x] Hit Reaction
 - [x] Death
 
+#### Fire Wall
+
+![Fire Wall](./resources/firewall.png)
+
+#### Leap
+
+![Leap](./resources/leap.png)
+
 ## [Fire Demon](./Characters#fire-demon)
 
 ### Model
 
 ![Fire Demon Model](https://imgur.com/gruogfi.png)
+
+#### Fire Ball
+
+![Leap](./resources/fireball.png)
 
 ### Animations
 - [x] Idle
